@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Care-I-Tea | Products</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Base -->
+  <link rel="stylesheet" href="css/base.css">
+
+  <!-- Products -->
+  <link rel="stylesheet" href="css/products.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg care-navbar">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="index.html">
+      <img src="assets/logo.png" class="logo" alt="Care-I-Tea Logo">
+      <span class="brand-name">Care-I-Tea</span>
+    </a>
+
+    <ul class="navbar-nav ms-auto nav-pills-custom">
+      <li class="nav-item"><a class="nav-link" href="index.html">About</a></li>
+      <li class="nav-item"><a class="nav-link active" href="products.html">Products</a></li>
+      <li class="nav-item"><a class="nav-link" href="socials.html">Socials</a></li>
+      <li class="nav-item"><a class="nav-link" href="order.html">Order Now</a></li>
+      <li class="nav-item"><a class="nav-link" href="login.html">Log In</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- PRODUCTS -->
+<section class="products-wrapper container">
+
+  <!-- EARL GREY -->
+  <div class="product-card stagger">
+    <div class="image-wrapper"
+         data-bs-toggle="modal"
+         data-bs-target="#earlGreyModal">
+
+      <h2 class="product-title">Earl Grey</h2>
+      <span class="price-tag">₱199</span>
+
+      <img src="assets/earl-grey.jpg" alt="Earl Grey Tea">
+    </div>
+  </div>
+
+  <!-- GREEN TEA -->
+  <div class="product-card stagger">
+    <div class="image-wrapper"
+         data-bs-toggle="modal"
+         data-bs-target="#greenTeaModal">
+
+      <h2 class="product-title">Green Tea</h2>
+      <span class="price-tag">₱189</span>
+
+      <img src="assets/green-tea.jpg" alt="Green Tea">
+    </div>
+  </div>
+
+  <!-- BLUE TERNATE -->
+  <div class="product-card stagger">
+    <div class="image-wrapper"
+         data-bs-toggle="modal"
+         data-bs-target="#blueTernateModal">
+
+      <h2 class="product-title">Blue Ternate</h2>
+      <span class="price-tag">₱209</span>
+
+      <img src="assets/blue-ternate.jpg" alt="Blue Ternate">
+    </div>
+  </div>
+
+  <!-- CHAMOMILE -->
+  <div class="product-card stagger">
+    <div class="image-wrapper"
+         data-bs-toggle="modal"
+         data-bs-target="#chamomileModal">
+
+      <h2 class="product-title">Chamomile</h2>
+      <span class="price-tag">₱179</span>
+
+      <img src="assets/chamomile.jpg" alt="Chamomile">
+    </div>
+  </div>
+
+</section>
+
+<!-- ================= MODALS ================= -->
+
+<!-- EARL GREY MODAL -->
+<div class="modal fade" id="earlGreyModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content product-modal">
+
+      <div class="modal-header">
+        <h3 class="modal-title">Earl Grey</h3>
+        <button class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <h4>Ingredients</h4>
+        <p>Earl Grey Tea Leaves • Stevia • Ascorbic Acid • Maltodextrin</p>
+
+        <h4>Benefits</h4>
+        <p>
+          Provides an energizing effect, improves mental focus and alertness,
+          and delivers antioxidants that support overall wellness.
+        </p>
+
+        <h4>How to use</h4>
+        <ul>
+          <li>Prepare one cup of hot or cold water.</li>
+          <li>2 tsp for lighter taste (≈ 5 grams)</li>
+          <li>3 tsp for stronger taste (≈ 8 grams)</li>
+          <li>Add powder and stir until dissolved.</li>
+          <li>Enjoy your Care-I Tea anytime.</li>
+        </ul>
+
+        <a href="order.html" class="buy-now-btn">Buy Now</a>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- OTHER MODALS (editable later) -->
+<div class="modal fade" id="greenTeaModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content product-modal">
+      <div class="modal-header">
+        <h3 class="modal-title">Green Tea</h3>
+        <button class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <h4>Ingredients</h4>
+        <p>Green Tea Leaves • Stevia • Ascorbic Acid • Maltodextrin</p>
+
+        <h4>Benefits</h4>
+        <p>
+          Supports weight management, boosts metabolism, enhances brain function, 
+          and helps reduce the risk of heart disease
+        </p>
+
+        <h4>How to use</h4>
+        <ul>
+          <li>Prepare one cup of hot or cold water.</li>
+          <li>2 tsp for lighter taste (≈ 5 grams)</li>
+          <li>3 tsp for stronger taste (≈ 8 grams)</li>
+          <li>Add powder and stir until dissolved.</li>
+          <li>Enjoy your Care-I Tea anytime.</li>
+        </ul>
+
+        <a href="order.html" class="buy-now-btn">Buy Now</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="blueTernateModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content product-modal">
+      <div class="modal-header">
+        <h3 class="modal-title">Blue Ternate</h3>
+        <button class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <h4>Ingredients</h4>
+        <p>Blue Ternate Tea Leaves • Stevia • Ascorbic Acid • Maltodextrin</p>
+
+        <h4>Benefits</h4>
+        <p>
+          Rich in antioxidants that support brain health and skin vitality, promotes relaxation, 
+          and offers an engaging sensory experience.
+        </p>
+
+        <h4>How to use</h4>
+        <ul>
+          <li>Prepare one cup of hot or cold water.</li>
+          <li>2 tsp for lighter taste (≈ 5 grams)</li>
+          <li>3 tsp for stronger taste (≈ 8 grams)</li>
+          <li>Add powder and stir until dissolved.</li>
+          <li>Enjoy your Care-I Tea anytime.</li>
+        </ul>
+
+        <a href="order.html" class="buy-now-btn">Buy Now</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="chamomileModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content product-modal">
+      <div class="modal-header">
+        <h3 class="modal-title">Chamomile</h3>
+        <button class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <h4>Ingredients</h4>
+        <p>Chamomile Tea Leaves • Stevia • Ascorbic Acid • Maltodextrin</p>
+
+        <h4>Benefits</h4>
+        <p>
+          Promotes relaxation and stress relief, helps improve sleep quality, 
+          and soothes digestive discomfort, making it ideal for calming routines.
+        </p>
+
+        <h4>How to use</h4>
+        <ul>
+          <li>Prepare one cup of hot or cold water.</li>
+          <li>2 tsp for lighter taste (≈ 5 grams)</li>
+          <li>3 tsp for stronger taste (≈ 8 grams)</li>
+          <li>Add powder and stir until dissolved.</li>
+          <li>Enjoy your Care-I Tea anytime.</li>
+        </ul>
+
+        <a href="order.html" class="buy-now-btn">Buy Now</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

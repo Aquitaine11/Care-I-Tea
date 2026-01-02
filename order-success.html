@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Order Successful | Care-I-Tea</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/order-success.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg care-navbar">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="index.html">
+      <img src="assets/logo.png" class="logo" alt="Care-I-Tea Logo">
+      <span class="brand-name">Care-I-Tea</span>
+    </a>
+
+    <ul class="navbar-nav ms-auto nav-pills-custom">
+      <li class="nav-item"><a class="nav-link" href="index.html">About</a></li>
+      <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+      <li class="nav-item"><a class="nav-link" href="socials.html">Socials</a></li>
+      <li class="nav-item"><a class="nav-link" href="order.html">Order Now</a></li>
+      <li class="nav-item"><a class="nav-link" href="login.html">Log In</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="success-section container">
+  <div class="success-box">
+
+    <div class="success-header animate fade-up">
+      <h1 class="success-title">Order Successful ☕</h1>
+      <p class="success-sub">
+        Thank you for choosing Care-I-Tea. Your order is being prepared with care.
+      </p>
+    </div>
+
+    <div class="success-content">
+
+      <div class="summary-card animate fade-up delay-1">
+        <h3>Customer Information</h3>
+        <div id="customerInfo"></div>
+      </div>
+
+      <div class="summary-card animate fade-up delay-2">
+        <h3>Order Summary</h3>
+        <div id="orderItems"></div>
+        <div class="total-line">
+          <span>Total</span>
+          <strong id="orderTotal"></strong>
+        </div>
+      </div>
+
+      <div class="summary-card animate fade-up delay-3">
+        <h3>Delivery</h3>
+        <p>Estimated delivery time: <strong>2–3 business days</strong></p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<script>
+const data = JSON.parse(localStorage.getItem("orderData"));
+
+if (data) {
+  document.getElementById("customerInfo").innerHTML = `
+    <p><strong>Name:</strong> ${data.name}</p>
+    <p><strong>Number:</strong> ${data.number}</p>
+    <p><strong>Address:</strong> ${data.address}</p>
+    <p><strong>Zip Code:</strong> ${data.zip}</p>
+    <p><strong>Payment:</strong> ${data.payment}</p>
+  `;
+
+  document.getElementById("orderItems").innerHTML = `
+    <ul class="order-list">
+      ${data.items.map(i =>
+        `<li>${i.name} × ${i.qty} <span>₱${i.total}</span></li>`
+      ).join("")}
+    </ul>
+  `;
+
+  document.getElementById("orderTotal").textContent = `₱${data.grandTotal}`;
+}
+</script>
+
+</body>
+</html>

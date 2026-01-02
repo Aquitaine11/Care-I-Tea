@@ -1,0 +1,107 @@
+/* =========================
+   LOGIN PAGE
+========================= */
+
+.login-section {
+  min-height: calc(100vh - 90px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+}
+
+/* LOGIN CARD */
+.login-card {
+  background: var(--cream-soft);
+  max-width: 420px;
+  width: 100%;
+  padding: 3rem;
+  border-radius: 22px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.12);
+  text-align: center;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease;
+}
+
+.login-card.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.login-card h1 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.login-sub {
+  font-size: 0.95rem;
+  opacity: 0.75;
+  margin-bottom: 2rem;
+}
+
+/* FORM */
+.form-group {
+  text-align: left;
+  margin-bottom: 1.3rem;
+}
+
+.form-group label {
+  font-size: 0.85rem;
+  opacity: 0.8;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid var(--border-soft);
+  background: rgba(255,255,255,0.9);
+  font-size: 0.95rem;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: var(--sage);
+  box-shadow: 0 0 0 3px rgba(120,145,120,0.2);
+}
+
+/* BUTTON */
+.login-btn {
+  width: 100%;
+  margin-top: 1rem;
+  padding: 14px;
+  border: none;
+  border-radius: 16px;
+  background: var(--sage);
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.login-btn:hover {
+  background: var(--sage-dark);
+  transform: translateY(-2px);
+}
+
+/* FOOTER LINKS */
+.login-footer {
+  margin-top: 1.6rem;
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+.login-footer a {
+  color: var(--sage-dark);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.login-footer span {
+  margin: 0 8px;
+}
